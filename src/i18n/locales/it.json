@@ -1,0 +1,45 @@
+{
+  "navbar": {
+    "search": "Cerca corsi o categorie...",
+    "teach": "Insegna su SkillBridge",
+    "teachTitle": "Trasforma la tua conoscenza in un'opportunità",
+    "teachDesc": "Raggiungi milioni di studenti insegnando su SkillBridge.",
+    "learning": "Il mio apprendimento",
+    "notifications": "Notifiche",
+    "noNotifications": "Nessuna notifica."
+  },
+  "profile": {
+    "myLearning": "Il mio apprendimento",
+    "accountSettings": "Impostazioni account",
+    "logout": "Disconnettersi"
+  },
+  "common": {
+    "cancel": "Annulla",
+    "learnMore": "Scopri di più",
+    "settings": "Impostazioni"
+  },
+
+  "instructor": {
+  "dashboard": {
+    "title": "Dashboard Istruttore",
+    "welcome": "Bentornato"
+  },
+  "navbar": {
+    "search": "Cerca corsi, studenti, lezioni...",
+    "newCourse": "Nuovo corso",
+    "notifications": "Notifiche",
+    "messages": "Messaggi",
+    "accountSettings": "Impostazioni account",
+    "myCourses": "I miei corsi",
+    "logout": "Disconnettersi"
+  },
+  "messages": {
+    "title": "Tutti i messaggi",
+    "empty": "Nessun messaggio al momento."
+  },
+  "notificationsPage": {
+    "title": "Notifiche",
+    "empty": "Nessuna notifica al momento."
+  }
+}
+}

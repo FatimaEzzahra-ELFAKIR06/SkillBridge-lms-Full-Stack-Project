@@ -1,0 +1,45 @@
+{
+  "navbar": {
+    "search": "ابحث عن الدورات أو التصنيفات...",
+    "teach": "درّس على SkillBridge",
+    "teachTitle": "حوّل خبرتك إلى فرصة",
+    "teachDesc": "وصل إلى ملايين المتعلمين من خلال التدريس على SkillBridge.",
+    "learning": "تعلمي",
+    "notifications": "الإشعارات",
+    "noNotifications": "لا توجد إشعارات."
+  },
+  "profile": {
+    "myLearning": "تعلمي",
+    "accountSettings": "إعدادات الحساب",
+    "logout": "تسجيل الخروج"
+  },
+  "common": {
+    "cancel": "إلغاء",
+    "learnMore": "اعرف المزيد",
+    "settings": "الإعدادات"
+  },
+
+  "instructor": {
+  "dashboard": {
+    "title": "لوحة تحكم المدرّس",
+    "welcome": "مرحبًا بعودتك"
+  },
+  "navbar": {
+    "search": "ابحث عن الدورات أو الطلاب أو الدروس...",
+    "newCourse": "دورة جديدة",
+    "notifications": "الإشعارات",
+    "messages": "الرسائل",
+    "accountSettings": "إعدادات الحساب",
+    "myCourses": "دوراتي",
+    "logout": "تسجيل الخروج"
+  },
+  "messages": {
+    "title": "كل الرسائل",
+    "empty": "لا توجد رسائل حالياً."
+  },
+  "notificationsPage": {
+    "title": "الإشعارات",
+    "empty": "لا توجد إشعارات حالياً."
+  }
+}
+}

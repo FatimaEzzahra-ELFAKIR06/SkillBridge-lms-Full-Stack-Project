@@ -1,0 +1,45 @@
+{
+  "navbar": {
+    "search": "Search for courses or categories...",
+    "teach": "Teach on SkillBridge",
+    "teachTitle": "Turn what you know into an opportunity",
+    "teachDesc": "Reach millions of learners around the world by teaching on SkillBridge.",
+    "learning": "My Learning",
+    "notifications": "Notifications",
+    "noNotifications": "No notifications."
+  },
+  "profile": {
+    "myLearning": "My Learning",
+    "accountSettings": "Account Settings",
+    "logout": "Logout"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "learnMore": "Learn more",
+    "settings": "Settings"
+  },
+
+  "instructor": {
+    "dashboard": {
+      "title": "Instructor Dashboard",
+      "welcome": "Welcome back"
+    },
+    "navbar": {
+      "search": "Search courses, students, lessons...",
+      "newCourse": "New Course",
+      "notifications": "Notifications",
+      "messages": "Messages",
+      "accountSettings": "Account Settings",
+      "myCourses": "My Courses",
+      "logout": "Logout"
+    },
+    "messages": {
+      "title": "All Messages",
+      "empty": "No messages yet."
+    },
+    "notificationsPage": {
+      "title": "Notifications",
+      "empty": "No notifications yet."
+    }
+  }
+}

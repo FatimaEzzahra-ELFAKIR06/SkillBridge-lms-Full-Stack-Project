@@ -1,0 +1,44 @@
+{
+  "navbar": {
+    "search": "Поиск курсов или категорий...",
+    "teach": "Преподавайте на SkillBridge",
+    "teachTitle": "Превратите свои знания в возможность",
+    "teachDesc": "Достигайте миллионов учащихся, обучая на SkillBridge.",
+    "learning": "Моё обучение",
+    "notifications": "Уведомления",
+    "noNotifications": "Нет уведомлений."
+  },
+  "profile": {
+    "myLearning": "Моё обучение",
+    "accountSettings": "Настройки аккаунта",
+    "logout": "Выйти"
+  },
+  "common": {
+    "cancel": "Отмена",
+    "learnMore": "Узнать больше",
+    "settings": "Настройки"
+  },
+  "instructor": {
+  "dashboard": {
+    "title": "Панель инструктора",
+    "welcome": "С возвращением"
+  },
+  "navbar": {
+    "search": "Поиск курсов, студентов, уроков...",
+    "newCourse": "Новый курс",
+    "notifications": "Уведомления",
+    "messages": "Сообщения",
+    "accountSettings": "Настройки аккаунта",
+    "myCourses": "Мои курсы",
+    "logout": "Выйти"
+  },
+  "messages": {
+    "title": "Все сообщения",
+    "empty": "Пока нет сообщений."
+  },
+  "notificationsPage": {
+    "title": "Уведомления",
+    "empty": "Пока нет уведомлений."
+  }
+}
+}

@@ -1,0 +1,143 @@
+.settings-wrapper {
+  display: flex;
+  height: 100vh;
+  background-color: #F0F0DB;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* LEFT SIDE */
+.settings-sidebar {
+  width: 250px;
+  background-color: #30364F;
+  color: white;
+  padding: 30px 20px;
+}
+
+.profile-mini {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.avatar-circle {
+  width: 80px;
+  height: 80px;
+  background-color: #ACBAC4;
+  color: #30364F;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin: 0 auto 10px;
+  font-weight: bold;
+}
+
+.settings-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.settings-sidebar li {
+  padding: 12px 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-bottom: 5px;
+  transition: 0.3s;
+}
+
+.settings-sidebar li:hover {
+  background-color: #ACBAC4;
+  color: #30364F;
+}
+
+.settings-sidebar .active {
+  background-color: #ACBAC4;
+  color: #30364F;
+}
+
+.logout {
+  margin-top: 30px;
+  background-color: #d9534f;
+  text-align: center;
+}
+
+/* RIGHT SIDE */
+.settings-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.settings-card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.08);
+  max-width: 700px;
+}
+
+.settings-card h2 {
+  margin-bottom: 20px;
+  color: #30364F;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #30364F;
+}
+
+input, textarea, select {
+  padding: 10px;
+  border: 1px solid #ACBAC4;
+  border-radius: 6px;
+}
+
+.save-btn {
+  background-color: #30364F;
+  color: #F0F0DB;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.save-btn:hover {
+  background-color: #1f2437;
+}
+
+.photo-preview {
+  margin-bottom: 20px;
+}
+
+.big-avatar {
+  width: 150px;
+  height: 150px;
+  background-color: #ACBAC4;
+  color: #30364F;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.avatar-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.big-avatar-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}

@@ -1,0 +1,21 @@
+{
+  "navbar": {
+    "search": "Kursları veya kategorileri ara...",
+    "teach": "SkillBridge'de öğret",
+    "teachTitle": "Bilgini bir fırsata dönüştür",
+    "teachDesc": "SkillBridge'de öğreterek milyonlara ulaş.",
+    "learning": "Öğrenmelerim",
+    "notifications": "Bildirimler",
+    "noNotifications": "Bildirim yok."
+  },
+  "profile": {
+    "myLearning": "Öğrenmelerim",
+    "accountSettings": "Hesap ayarları",
+    "logout": "Çıkış yap"
+  },
+  "common": {
+    "cancel": "İptal",
+    "learnMore": "Daha fazla öğren",
+    "settings": "Ayarlar"
+  }
+}
